@@ -1,4 +1,4 @@
-# Exemplo de ~/.config/zelador/zelador.toml — copie e ajuste. Tudo é opcional: sem arquivo, valem os padrões.
+# Exemplo de ~/.config/arckhe-zelador/zelador.toml — copie e ajuste. Tudo é opcional: sem arquivo, valem os padrões.
 
 [geral]
 raizes = ["~/projetos"]            # onde ficam seus projetos

@@ -1,44 +1,45 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zelador: o agente que te ajuda a melhorar o seu sistema todo dia</title>
 <meta name="description" content="Grátis: toda manhã o Zelador avisa o que falhou e, toda segunda, traz o que vale consertar. Você decide o que fazer.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/zelador/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/zelador/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/zelador/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-zelador/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-zelador/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-zelador/guia/es/">
 <meta property="og:title" content="Zelador: o agente que te ajuda a melhorar o seu sistema todo dia">
 <meta property="og:description" content="Grátis: toda manhã o Zelador avisa o que falhou e, toda segunda, traz o que vale consertar. Você decide o que fazer.">
-<meta property="og:image" content="https://inematds.github.io/zelador/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-zelador/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -49,8 +50,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -60,7 +61,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -95,7 +96,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -129,10 +130,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -157,9 +158,9 @@
   <a class="brand" href="#top"><span class="emoji">🔦</span> Zelador</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-zelador" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-zelador" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#explicado">O ganho</a>
@@ -170,7 +171,7 @@
     <a class="sec opt" href="#prova">A prova</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn ghost" href="https://github.com/inematds/zelador" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-zelador" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -186,7 +187,7 @@
         <a class="btn ghost" href="#comecar">Como começar</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Zelador: saiba o que falhou de madrugada e decida o que vale consertar"></figure>
+    <figure><img src="../capa/capa.png" alt="Zelador: saiba o que falhou de madrugada e decida o que vale consertar"></figure>
   </div>
 </header>
 
@@ -194,7 +195,7 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>Quem deixa robôs e rotinas de IA trabalhando sozinhos só descobre o problema quando alguém reclama. <strong>O Zelador é um agente gratuito, um programa que trabalha sozinho no seu computador e fica de olho nisso por você:</strong> toda madrugada ele confere o que deu erro no seu computador, e toda semana junta o que vale melhorar num formulário simples, para você decidir. Se você ainda não anota o que dá errado, ele cria as listas. Se já anota, ele usa as suas. Para instalar, basta pedir à sua IA.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Zelador: aviso toda manhã, erro que se repete, pauta da semana, explicação simples, você decide, usa o que você já tem" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Zelador: aviso toda manhã, erro que se repete, pauta da semana, explicação simples, você decide, usa o que você já tem" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="explicado"><div class="wrap">
@@ -290,7 +291,7 @@
     <div class="card"><h3>3. Diga sim ao que fizer sentido</h3><p>Com o seu sim, ela instala numa pasta permanente, liga o aviso, agenda a ronda, liga a explicação simples, se você quiser, e passa a anotar as falhas que aparecerem no trabalho com ela.</p></div>
   </div>
   <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o projeto Zelador em https://github.com/inematds/zelador (o README explica tudo, inclusive a instalação).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o projeto Zelador em https://github.com/linnoff88-dev/arckhe-zelador (o README explica tudo, inclusive a instalação).
 Baixe uma cópia numa pasta temporária, fora dos meus projetos, e rode só o diagnóstico, a partir da pasta onde ficam os meus projetos (procure; se eu não tiver, siga sem ela). Não altere nada.
 Depois me responda em português simples:
 1. Ele enxerga as rotinas que rodam aqui? O que ele veria, o que não veria, e ele continua rodando sem ninguém conectado?
@@ -301,7 +302,7 @@ Não instale nem mude nada ainda. Mostre o plano e espere eu dizer sim.
 Quando eu disser sim, instale numa pasta permanente, nunca na temporária.</pre>
     <button class="btn" id="copiarPedido" style="margin-top:10px">Copiar o pedido</button>
   </div>
-  <div class="card" style="margin-top:16px"><h3>🛠️ Prefere instalar à mão?</h3><p>Os comandos e os detalhes estão na página técnica do projeto.</p><p><a class="btn ghost" href="https://github.com/inematds/zelador#instalação-técnica" target="_blank" rel="noopener">Ver a instalação técnica</a></p></div>
+  <div class="card" style="margin-top:16px"><h3>🛠️ Prefere instalar à mão?</h3><p>Os comandos e os detalhes estão na página técnica do projeto.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-zelador#instalação-técnica" target="_blank" rel="noopener">Ver a instalação técnica</a></p></div>
 </div></section>
 
 <section id="prova"><div class="wrap">
@@ -327,7 +328,7 @@ Quando eu disser sim, instale numa pasta permanente, nunca na temporária.</pre>
     <div class="card"><h3>Meus dados saem do computador?</h3><p>O Zelador não tem nenhum serviço na internet. Só sai o que você ligar, mas atenção: o aviso pode levar trechos dos registros, e a explicação envia à sua IA os detalhes de cada item e o fim dos registros. Ele tenta ocultar senhas, mas não garante pegar todas. Se os registros têm dados de clientes ou pacientes, peça à IA para tirar os trechos do aviso e deixar a explicação desligada.</p></div>
     <div class="card"><h3>Ele conserta os erros sozinho?</h3><p>Não, de propósito. Ele traz a proposta, e você decide. Depois, é só pedir à sua IA para fazer o que aprovou.</p></div>
   </div>
-  <p class="fonte" style="margin-top:22px">E você: se uma rotina sua desse erro hoje à noite, quanto tempo levaria para descobrir? Grátis no inema.club. Roda no seu computador.</p>
+  <p class="fonte" style="margin-top:22px">E você: se uma rotina sua desse erro hoje à noite, quanto tempo levaria para descobrir? Grátis no https://linnoff88-dev.github.io/arckhe-zelador. Roda no seu computador.</p>
   <p style="margin-top:14px"><a class="btn" href="#comecar">Como começar</a></p>
 </div></section>
 </main>
@@ -335,9 +336,9 @@ Quando eu disser sim, instale numa pasta permanente, nunca na temporária.</pre>
 <footer>
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">Grátis</div>
-    <p style="margin-top:18px">Zelador · grátis no inema.club · roda no seu computador ·
-      <a href="https://github.com/inematds/zelador">inematds/zelador</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">Zelador · grátis no https://linnoff88-dev.github.io/arckhe-zelador · roda no seu computador ·
+      <a href="https://github.com/linnoff88-dev/arckhe-zelador">linnoff88-dev/zelador</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-zelador">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

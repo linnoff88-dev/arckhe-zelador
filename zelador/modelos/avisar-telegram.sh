@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Modelo de aviso pelo Telegram para o zelador: avisar-telegram.sh "mensagem"
 # Use: aviso.comando = ["bash", "/caminho/avisar-telegram.sh"]
-# Lê ZELADOR_TELEGRAM_TOKEN e ZELADOR_TELEGRAM_CHAT de ~/.config/zelador/telegram.env (fora de qualquer repo).
+# Lê ZELADOR_TELEGRAM_TOKEN e ZELADOR_TELEGRAM_CHAT de ~/.config/arckhe-zelador/telegram.env (fora de qualquer repo).
 # Nunca imprime o token.
 set -uo pipefail
-ENV="${ZELADOR_TELEGRAM_ENV:-$HOME/.config/zelador/telegram.env}"
+ENV="${ZELADOR_TELEGRAM_ENV:-$HOME/.config/arckhe-zelador/telegram.env}"
 [ -f "$ENV" ] && . "$ENV"
 : "${ZELADOR_TELEGRAM_TOKEN:?defina ZELADOR_TELEGRAM_TOKEN em $ENV}"
 : "${ZELADOR_TELEGRAM_CHAT:?defina ZELADOR_TELEGRAM_CHAT em $ENV}"

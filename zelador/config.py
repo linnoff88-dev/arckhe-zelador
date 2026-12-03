@@ -70,7 +70,7 @@ PADRAO = {
 
 
 def caminho_config():
-    return Path(os.environ.get('ZELADOR_CONFIG', '~/.config/zelador/zelador.toml')).expanduser()
+    return Path(os.environ.get('ZELADOR_CONFIG', '~/.config/arckhe-zelador/zelador.toml')).expanduser()
 
 
 def mesclar(base, extra):

@@ -17,7 +17,7 @@ class Base(unittest.TestCase):
         self.proj = self.home / 'projetos'
         self.proj.mkdir(parents=True)
         self.env = mock.patch.dict(os.environ, {'HOME': str(self.home),
-                                                'ZELADOR_CONFIG': str(self.home / '.config/zelador/zelador.toml')})
+                                                'ZELADOR_CONFIG': str(self.home / '.config/arckhe-zelador/zelador.toml')})
         self.env.start()
         self.cfg = config.carregar()
         self.cfg['geral']['raizes'] = [str(self.proj)]

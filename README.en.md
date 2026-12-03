@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Zelador](guia/assets/banner-en.jpg)](https://inematds.github.io/zelador/guia/en/)
+[![Zelador](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-zelador/guia/en/)
 
 **The Zelador agent helps you improve your system every day.** Without it, you only find out about problems when someone complains. With it, your machine’s routines are checked every night, and in the morning it lets you know. If you turn on explanations from your AI, it investigates the cause and suggests a fix. You decide and ask the AI to do it.
 
 ## 📖 Guide
 
-To understand what it does and how it changes your day (without the technical details): **https://inematds.github.io/zelador/guia/en/**
+To understand what it does and how it changes your day (without the technical details): **https://linnoff88-dev.github.io/arckhe-zelador/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=sGH71t81exM
 
@@ -33,7 +33,7 @@ People who leave robots and AI agents working on their own only find out about p
 Open Claude Code or Codex on the machine where the routines run, in the folder where your projects are, and paste:
 
 ```text
-Read the Zelador project at https://github.com/inematds/zelador (the README explains everything, including installation).
+Read the Zelador project at https://github.com/linnoff88-dev/arckhe-zelador (the README explains everything, including installation).
 Download a copy to a temporary folder, outside my projects, and run only the diagnostic from the folder where my projects are (look for it; if I don’t have one, continue without it). Don’t change anything.
 Then answer me in plain English:
 1. Can it see the routines running here? What would it see, what wouldn’t it see, and will it keep running when nobody is logged in?
@@ -51,7 +51,7 @@ When I say yes, install it in a permanent folder, never the temporary one.
 Python 3.11+, standard library only. Tested on Linux; sources that aren’t available on the machine (no `journalctl`, no cron) are skipped and shown as skipped in the report. No API: AI explanations are optional and use the command you choose (for example, `claude -p` with your subscription).
 
 ```bash
-git clone https://github.com/inematds/zelador.git && cd zelador
+git clone https://github.com/linnoff88-dev/arckhe-zelador.git && cd zelador
 python3 -m unittest discover -s tests -v     # 27 tests, sem rede
 bin/zelador iniciar                          # diagnóstico: não escreve nada
 bin/zelador iniciar --aplicar                # cria o que falta, nunca sobrescreve
@@ -78,7 +78,7 @@ A similar filename (`ERRORS.md`, `TODO.md`) is adopted by `--aplicar` only if yo
 | 1 | See what you already have and what’s missing | `zelador iniciar` | 🧠 |
 | 2 | Create what’s missing and map what you already use | `zelador iniciar --aplicar` | ⚙️ |
 | 3 | Tell the agent to record failures, limits, and pending items (paste into CLAUDE.md/AGENTS.md) | `zelador bloco` | 🧠 |
-| 4 | Choose notifications (Telegram, desktop, or none) and, if you like, the AI that explains | edit `~/.config/zelador/zelador.toml` | 🧠 |
+| 4 | Choose notifications (Telegram, desktop, or none) and, if you like, the AI that explains | edit `~/.config/arckhe-zelador/zelador.toml` | 🧠 |
 | 5 | Schedule | `zelador agendar --aplicar` | ⚙️ |
 | 6 | Every day at 04:20: routine failures, low memory, repeated errors, cron errors, new logs, disk | `zelador noite` | ⚙️ |
 | 7 | Every Monday at 07:45: agenda with recurring failures, serious overnight issues, your other monitors, tasks where retrying does not help, open limits, and stalled pending items. Anything left undecided stays on the agenda until you decide. The notice arrives in red (🟥) and the daily notice repeats the red line until you acknowledge it in the panel | `zelador pauta --avisar` | ⚙️ |
@@ -88,8 +88,8 @@ A similar filename (`ERRORS.md`, `TODO.md`) is adopted by `--aplicar` only if yo
 
 ## Where everything lives
 
-- Configuration: `~/.config/zelador/zelador.toml` (commented example in `exemplos/zelador.toml`).
-- Data: `~/.local/share/zelador/` — `noite/` (overnight reports), `pautas/`, `decisoes.json`, `explicacoes.json`.
+- Configuration: `~/.config/arckhe-zelador/zelador.toml` (commented example in `exemplos/zelador.toml`).
+- Data: `~/.local/share/arckhe-zelador/` — `noite/` (overnight reports), `pautas/`, `decisoes.json`, `explicacoes.json`.
 - Templates for the files it creates: `zelador/modelos/`.
 - Telegram notifications: `zelador/modelos/avisar-telegram.sh` (token in one of your files, never in the repository).
 - Demo agenda, with made-up data: `exemplos/pauta-demo.json`.

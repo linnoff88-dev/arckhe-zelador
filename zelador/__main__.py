@@ -18,7 +18,7 @@ from . import agendar, config, iniciar, noite, painel, pauta
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog='zelador', description=__doc__.split('\n')[0])
-    ap.add_argument('--config', help='arquivo TOML (padrão ~/.config/zelador/zelador.toml ou $ZELADOR_CONFIG)')
+    ap.add_argument('--config', help='arquivo TOML (padrão ~/.config/arckhe-zelador/zelador.toml ou $ZELADOR_CONFIG)')
     sub = ap.add_subparsers(dest='acao', required=True)
     s = sub.add_parser('iniciar')
     s.add_argument('--raiz')
