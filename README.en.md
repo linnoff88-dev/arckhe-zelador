@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Zelador](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-zelador/guia/en/)
+[![Zelador](https://linnoff88-dev.github.io/arckhe-zelador/guia/)](https://linnoff88-dev.github.io/arckhe-zelador/guia/en/)
 
 **The Zelador agent helps you improve your system every day.** Without it, you only find out about problems when someone complains. With it, your machine’s routines are checked every night, and in the morning it lets you know. If you turn on explanations from your AI, it investigates the cause and suggests a fix. You decide and ask the AI to do it.
 
